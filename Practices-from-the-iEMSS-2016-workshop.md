@@ -1,5 +1,12 @@
 This a listing of the practices shared by participants in the iEMSS 2016 workshop held in Toulouse, France.
 
+Each Response (R) should include:
+    What: 
+    When:
+    How:
+    Why:
+    (name of contributor)
+
 **Q1- How do you identify stakeholders?**
 
 
