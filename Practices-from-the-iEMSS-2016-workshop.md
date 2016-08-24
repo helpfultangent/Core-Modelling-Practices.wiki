@@ -27,13 +27,13 @@ Q6 - How do you determine the level of authenticity the stakeholders should have
     Use when: Customer understands requirements of model and does not expect undue influence of process.  
     Do not use when: customer tries to overrifde detailed implement, or makes decisions at expense of others.
     How: elicit feedback on obvious decisions about model. 
-    why: if customer is informed and doesn't impact on procedural justice, then their reques are closest to what   the model needs. 
-e.g. many paritcipatory modelling techniques (PTO - Joseph)
+    why: if customer is informed and doesn't impact on procedural justice, then their reques are closest to what     the model needs. 
+    e.g. many paritcipatory modelling techniques (PTO - Joseph)
 
     R7 - Be clear about the 'cental' objective of the model: 
-a) - understanding the system (academia)
-b) - decision support (practice)
-And empower stakeholders, if necessary and do not promise a mandate, they do not have (Hannah Kaow)
+       a) - understanding the system (academia)
+       b) - decision support (practice)
+    And empower stakeholders, if necessary and do not promise a mandate, they do not have (Hannah Kaow)
 
 
  
