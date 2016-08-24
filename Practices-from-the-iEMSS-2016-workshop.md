@@ -11,6 +11,13 @@ This a listing of the practices shared by participants in the iEMSS 2016 worksho
 
 **Q5 - How do you identify and select project outcomes that satisfy stakeholder objectives?**
 
+    R1 - Prioritise, order your outcomes so that you attempt to resolve problems and show results ?nigre? - early even if it's not the final story.
+
+    R2 - What- ???Aeteindibility??? - reality hits the road
+    When: time or other constraints bounded
+    How: Box it in 1st might be a technical bound then a minimum acceptable and then negotiate
+    Why: Solution is usually open-ended savehohat??? hard to be clearly identified actual outcomes usually.
+
 **Q6 - How do you determine the level of authenticity the stakeholders should have in making decisions about the model?**
 
     R1 - Modelers should exercise some care in not "equalizing" all points of view if that is inappropriate.     Decision makers may see a 50/50 situation that should be more like 20/80.
