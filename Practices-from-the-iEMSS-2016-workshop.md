@@ -133,14 +133,17 @@ Example: land use policy problems
     Why:Instead of discussing policies directly, to include their criteria
     Example: Renn, 1994 (?)
     (name of contributor)KAS
-##### 3.2  What:Gather information from all (Broad swath engagement)
+##### 3.3  What:Gather information from all (Broad swath engagement)
     When: 
     How: I try to gather as much information as possible from each stakeholder - not just what they think is relevant or important, but what unique perspective or viewpoint does this stakeholder bring that others cannot?
     Why:
-    (name of contributor)
-    Why:
     Example: 
     (name of contributor)Scott Peckham
+##### 3.4  What: 
+    When:
+    How:
+    Why:
+    (name of contributor)Kas
 **Q4 - How do you engage stakeholders effectively in formulating the problem?**
 ##### 4.1  What: 
     When:
