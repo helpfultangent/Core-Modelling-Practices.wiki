@@ -155,9 +155,9 @@ Example: land use policy problems
     (name of contributor) Hannah Keow
 
 ##### 4.3  What: Play the devils advocate
-    When: 
-    How: 
-    Why: 
+    When: When people are 'too agreeable" 
+    How: Say negative or opposite position statements
+    Why: Gets people thinking
     (name of contributor) Dan Ames
 ##### 4.4  What: 
     When: 
