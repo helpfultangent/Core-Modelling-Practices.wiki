@@ -174,11 +174,16 @@ Example: land use policy problems
     How: Have stakeholders describe how a solution could potentially improve their life. Make sure you keep in regular contact with them. Showing what's in it for them.
     Why: 
     (name of contributor) Elena
-##### 4.7  What: 
-    When: 
+##### 4.7  What:Formulate Scenarios
+    When: Ask stakeholder opinions
     How: 
+    Why: This helps us understand if we are on the right track and helps them in formulating the problem in an effective and clear way, so that we give them the feeling that the clearer their formulation of the problem, the better the solution we can come up with.
+    (name of contributor) Antonio Maruglia
+##### 4.8  What: Iterative Meetings
+    When: Similar to Q1 answers, mostly through iterative meetings at any stage where the focus group or meeting information provides critical input into a project. At that point it is most important to check ....missing rest of comment, looks like it was ripped during the workshop because there is tape on the sticky note.
+    How: Summarize minutes after a stakeholder meeting and send that to participants to check whether your understanding is correct
     Why: 
-    (name of contributor)
+    (name of contributor) Marit
 
 **Q5 - How do you identify and select project outcomes that satisfy stakeholder objectives?**
 
