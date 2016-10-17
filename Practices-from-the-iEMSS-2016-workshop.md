@@ -122,22 +122,31 @@ Example: land use policy problems
     (name of contributor)
 
 **Q3 - How do you identify what information you need from stakeholders?**
-##### 3.1  What: 
-    When:
-    How:
+##### 3.1  What: What matters most to you?
+    When:Almost always use this, but particularly when need someone else to implement the outcome
+    How: one-on-one (mostly) dialogue, prior knowledge of sensitivities, negotiation of what and also their investment.
+    Why: some stakeholders will not believe outcomes or process unless they can see something they identify with. Others will be a general process thing (e.g. equity/fairness).
+    (name of contributor)NA
+##### 3.2  What: Value-tree analysis 
+    When: Range of normative assessment criteria of stakeholders needed
+    How: Worshop & visualization where we actually gain requirements and aims that we have to achieve and if we need more information we talk with them
+    Why:Instead of discussing policies directly, to include their criteria
+    Example: Renn, 1994 (?)
+    (name of contributor)KAS
+##### 3.2  What:Gather information from all (Broad swath engagement)
+    When: 
+    How: I try to gather as much information as possible from each stakeholder - not just what they think is relevant or important, but what unique perspective or viewpoint does this stakeholder bring that others cannot?
     Why:
     (name of contributor)
-##### 3.2  What: 
-    When:
-    How:
     Why:
-    (name of contributor)
+    Example: 
+    (name of contributor)Scott Peckham
 **Q4 - How do you engage stakeholders effectively in formulating the problem?**
 ##### 4.1  What: 
     When:
     How:
     Why:
-    (name of contributor)
+    (name of contributor)Kas
 ##### 4.2  What: 
     When:
     How:
