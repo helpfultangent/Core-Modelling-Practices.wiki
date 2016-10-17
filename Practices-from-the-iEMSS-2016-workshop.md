@@ -1,6 +1,6 @@
 This a listing of the practices shared by participants in the iEMSS 2016 workshop held in Toulouse, France.
 
-Each Response (R) should include:
+Each Response should include:
     What: 
     When:
     How:
@@ -107,11 +107,13 @@ Example: land use policy problems
     Why: gives you insights before you might hurst sensibilities
     (name of contributor)Hannah Kesow
 
-##### 2.7  What: 
-    When:
-    How:
-    Why:
-    (name of contributor)
+##### 2.7  What: Open discussion with homogeneous small groups
+    When: Typically used at scenario development stage. Identifying sensitive topics is more difficult when in a mixed focus group. People will/may not feel comfortable voicing their sensitivities if other viewpoints are at the meeting.
+    How: Have a very open discussion on a personal level where I only ask questions. Very important not to show any of your own opinons. Perhaps paint the diversity of opinions and ask people what they think of this.
+    Why:See above - homogeneity provides a safer environment to voice concerns.
+    Example: Many research projects where I worked with local interest gruops = farmers, NGOs, etc.
+
+    (name of contributor) Marit
 
 ##### 2.8  What: 
     When:
