@@ -112,14 +112,7 @@ Example: land use policy problems
     How: Have a very open discussion on a personal level where I only ask questions. Very important not to show any of your own opinons. Perhaps paint the diversity of opinions and ask people what they think of this.
     Why:See above - homogeneity provides a safer environment to voice concerns.
     Example: Many research projects where I worked with local interest gruops = farmers, NGOs, etc.
-
     (name of contributor) Marit
-
-##### 2.8  What: 
-    When:
-    How:
-    Why:
-    (name of contributor)
 
 **Q3 - How do you identify what information you need from stakeholders?**
 ##### 3.1  What: What matters most to you?
@@ -150,16 +143,16 @@ Example: land use policy problems
     Why: It's important to identify stakeholders what is in it for them. Why would they give you the information? How would sharing their knoweldge benefit them?
     (name of contributor)Antonio Marit
 **Q4 - How do you engage stakeholders effectively in formulating the problem?**
-##### 4.1  What: 
-    When:
-    How:
-    Why:
-    (name of contributor)Kas
-##### 4.2  What: 
-    When:
-    How:
-    Why:
-    (name of contributor)
+##### 4.1  What: Develop trust/respect with active listening and paraphrasing
+    When: 
+    How: Active listening and paraphrasing and follow-up questions.  Good communication and explaining skills
+    Why: It is critical to develop a mutual trust/respect relationship, w/active listening
+    (name of contributor)Scott Peckham
+##### 4.2  What: Round table and world cafe
+    When: Create joint problem definition by a group
+    How: (info inputs) presentation rounds; group discussions, rotation, plenary
+    Why: stakeholder in one room, included into project activities.
+    (name of contributor) Hannah Keow
 
 **Q5 - How do you identify and select project outcomes that satisfy stakeholder objectives?**
 
