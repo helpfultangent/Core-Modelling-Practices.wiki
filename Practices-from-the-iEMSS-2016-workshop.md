@@ -12,8 +12,7 @@ Each Response (R) should include:
 ##### 1.1 What: _**Stakeholder mapping/analysis**_
     When: identifying stakeholders
     How: literature analysis and interviews (snowball) visualizing and structuring e.g. cntal and peripheral activities dormant
-    Why: systematic overview on actions to involve (potentially)
-Example: Lima - Water.de
+    Why: systematic overview on actions to involve (potentially), Example: www.Lima-Water.de
     (name of contributor) NA
 
 ##### 1.2 What: _**Literature review describing similar problems**_
