@@ -9,6 +9,19 @@ Each Response (R) should include:
 
 **Q1- How do you identify stakeholders?**
 
+ What: ### Stakeholder mapping/analysis
+    When: identifying stakeholders
+    How: literature analysis and interviews (snowball) visualizing and structuring e.g. cntal and peripheral activities dormant
+    Why: systematic overview on actions to involve (potentially)
+Example: Lima - Water.de
+    (name of contributor) NA
+
+ What: 
+    When:
+    How:
+    Why:
+    (name of contributor)
+
 
 **Q2 - How do you identify sensitivities?**
 
