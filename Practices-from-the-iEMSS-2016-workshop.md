@@ -74,17 +74,18 @@ Example: land use policy problems
 
 **Q2 - How do you identify sensitivities?**
 
-##### 2.1 What: 
-    When:
+##### 2.1 What: The unbiased observer 
+    When: Look for opportunities to see/hear stakeholders articulate their concerns that I don't need to arrange. Talk to people who are aware of the issues, but who are not stakeholders directly. Gather "community perceptions"
     How:
     Why:
-    (name of contributor)
+    (name of contributor) Scott Peckham
 
-##### 2.2 What: 
-    When:
-    How:
-    Why:
-    (name of contributor)
+##### 2.2 What: Round Robin Calling (though less in-depth than typical round robin)
+    When: Limitations of talking to individuals because of perceived fairness
+    How:General environment, scan with individual groups of stakeholders
+    Why: Gets the big issues identified, the rest will follow
+    (name of contributor) NA
+
 ##### 2.3  What: 
     When:
     How:
