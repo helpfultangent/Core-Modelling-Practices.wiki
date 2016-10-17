@@ -73,6 +73,50 @@ Example: land use policy problems
 
 
 **Q2 - How do you identify sensitivities?**
+ ##### 2.1 What: 
+    When:
+    How:
+    Why:
+    (name of contributor)
+
+ ##### 2.2 What: 
+    When:
+    How:
+    Why:
+    (name of contributor)
+##### 2.3  What: 
+    When:
+    How:
+    Why:
+    (name of contributor)
+
+##### 2.4  What: 
+    When:
+    How:
+    Why:
+    (name of contributor)
+##### 2.5  What: 
+    When:
+    How:
+    Why:
+    (name of contributor)
+##### 2.6  What: 
+    When:
+    How:
+    Why:
+    (name of contributor)
+
+##### 2.7  What: 
+    When:
+    How:
+    Why:
+    (name of contributor)
+
+##### 2.8  What: 
+    When:
+    How:
+    Why:
+    (name of contributor)
 
 **Q3 - How do you identify what information you need from stakeholders?**
 
