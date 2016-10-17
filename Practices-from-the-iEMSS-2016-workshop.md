@@ -159,16 +159,16 @@ Example: land use policy problems
     How: Say negative or opposite position statements
     Why: Gets people thinking
     (name of contributor) Dan Ames
-##### 4.4  What: 
+##### 4.4  What: Identify specific points/milestones during meetings
     When: 
+    How: Propose possible solutions after milestones identified and then have a dialogue about getting to those milestones.
+    Why: having people identify key performance metrics or goals first, helps offset risks of compounding expectations for stakeholders. 
+    (name of contributor) NA
+##### 4.5  What: Early mock-up prototyping
+    When: Complex, multi-stage had to community simply, open to change (agile)
     How: 
-    Why: 
-    (name of contributor)
-##### 4.5  What: 
-    When: 
-    How: 
-    Why: 
-    (name of contributor)
+    Why: Because addressing the whole problem is too hard to know or have a clearly explained concept. Stakeholders may not know what they are agreeing to really and need smaller project bites to start down a path to action.
+    (name of contributor)NA
 ##### 4.6  What: 
     When: 
     How: 
