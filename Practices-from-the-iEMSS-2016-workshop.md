@@ -16,11 +16,19 @@ Each Response (R) should include:
 Example: Lima - Water.de
     (name of contributor) NA
 
- What: 
+    What: _**Literature review describing similar problems**_
+_**Contacting associations/community groups who seem to indlue people that are responsible / affected by the problem**_
+_**Identify and contact governmental departments who should be doing something about it**_
     When:
     How:
     Why:
-    (name of contributor)
+    (name of contributor)Elena
+
+What: **_Talk with project partners familiar with the market_**
+    When:
+    How:talk with project partners, then complement this identification with e "business intelligence" exercise, based on tools like Quested Orbit
+    Why: To identify the actors who operated in the sector, as well as competitors and keep an eye' on what they do, the products they develop, etc.
+    (name of contributor) Antonio Marugulia
 
 
 **Q2 - How do you identify sensitivities?**
