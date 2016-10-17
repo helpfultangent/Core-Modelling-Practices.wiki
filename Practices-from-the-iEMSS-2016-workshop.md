@@ -9,14 +9,14 @@ Each Response (R) should include:
 
 **Q1- How do you identify stakeholders?**
 
-## 1.1 What: _**Stakeholder mapping/analysis**_
+### 1.1 What: _**Stakeholder mapping/analysis**_
     When: identifying stakeholders
     How: literature analysis and interviews (snowball) visualizing and structuring e.g. cntal and peripheral activities dormant
     Why: systematic overview on actions to involve (potentially)
 Example: Lima - Water.de
     (name of contributor) NA
 
-## 1.2 What: _**Literature review describing similar problems**_
+### 1.2 What: _**Literature review describing similar problems**_
 _**Contacting associations/community groups who seem to indlue people that are responsible / affected by the problem**_
 _**Identify and contact governmental departments who should be doing something about it**_
     When:
@@ -24,31 +24,31 @@ _**Identify and contact governmental departments who should be doing something a
     Why:
     (name of contributor)Elena
 
-## 1.3 What: **_Talk with project partners familiar with the market_**
+### 1.3 What: **_Talk with project partners familiar with the market_**
     When:
     How:talk with project partners, then complement this identification with e "business intelligence" exercise, based on tools like Quested Orbit
     Why: To identify the actors who operated in the sector, as well as competitors and keep an eye' on what they do, the products they develop, etc.
     (name of contributor) Antonio Marugulia
 
-## 1.4 What: _**Fit the demand**_
+### 1.4 What: _**Fit the demand**_
     When:
     How:
     Why:Talking to other researchers to know their demands and problems in research.
     (name of contributor) Kai
 
-## 1.5 What: Internet searches to identify people and then those lead to names of people they know or work with
+### 1.5 What: Internet searches to identify people and then those lead to names of people they know or work with
     When: 
     How: reading publications, when available by the people involved
     Why: determine connectivity between people, roles, hierarchy, power structure
     (name of contributor) NA
 
-## 1.6 What: _**Talk to policy makers**_
+### 1.6 What: _**Talk to policy makers**_
     When:
     How:
     Why:Find out who they interact with, which NGOs, community groups, individuals
     (name of contributor) Marit
 
-## 1.7 What: _**General Internet search for community organizations **_focused on the topic
+### 1.7 What: _**General Internet search for community organizations **_focused on the topic
     When: When I am developing my research all the way at the start before framing the research method
     How:search and then contact these groups via email and follow-up with a face-to-face meeting to check whether they have a stake in the issue I am looking at. 
 * face-to-face meetings with individuals (e.g. team leaders) or as a group
@@ -57,17 +57,18 @@ _**Identify and contact governmental departments who should be doing something a
     Why:
     (name of contributor) Marit
 
-## 1.8 What: ****Wait for stakeholders to self nominate****
+### 1.8 What: ****Wait for stakeholders to self nominate****
     When: It is important to know who values their stakeholder position
     How:Wait for stakeholders to come forward
     Why: It's useful to find out who thinks their position is important
 Example: Spring City Hydropower
     (name of contributor) Marit
 
-## 1.9 What: 
-    When:
-    How:
-    Why:
+### 1.9 What: _**Scoping Analysis for State of the Environment**_ (note contributor thinks this needs better name)
+    When: Use when contentious needs to be implemented in real world
+    How: Diagramming and discussion, or analysis | Imagine how will be implemented at each stage who is affected, who can help, who might stop it, etc. (who can talk for groups of stakeholders),
+    Why: remove blocs
+Example: land use policy problems
     (name of contributor)
 
 
