@@ -154,6 +154,32 @@ Example: land use policy problems
     Why: stakeholder in one room, included into project activities.
     (name of contributor) Hannah Keow
 
+##### 4.3  What: 
+    When: 
+    How: 
+    Why: 
+    (name of contributor) 
+##### 4.4  What: 
+    When: 
+    How: 
+    Why: 
+    (name of contributor)
+##### 4.5  What: 
+    When: 
+    How: 
+    Why: 
+    (name of contributor)
+##### 4.6  What: 
+    When: 
+    How: 
+    Why: 
+    (name of contributor)
+##### 4.7  What: 
+    When: 
+    How: 
+    Why: 
+    (name of contributor)
+
 **Q5 - How do you identify and select project outcomes that satisfy stakeholder objectives?**
 
 ##### 5.1 - Prioritise, order your outcomes so that you attempt to resolve problems and show results ?nigre? - early even if it's not the final story.
