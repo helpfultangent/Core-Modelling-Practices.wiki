@@ -86,27 +86,27 @@ Example: land use policy problems
     Why: Gets the big issues identified, the rest will follow
     (name of contributor) NA
 
-##### 2.3  What: 
-    When:
-    How:
+##### 2.3  What: Identify public/community meetings which potential stakeholders will attend
+    When: 
+    How:Make a point of going to the meeting and holding informal conversations with them to identify the sensitivities
     Why:
-    (name of contributor)
+    (name of contributor) NA
 
-##### 2.4  What: 
+##### 2.4  What: Conduct a survey stating the problem and how it will affect your normal living
     When:
-    How:
-    Why:
-    (name of contributor)
-##### 2.5  What: 
-    When:
-    How:
-    Why:
-    (name of contributor)
-##### 2.6  What: 
-    When:
-    How:
-    Why:
-    (name of contributor)
+    How: Most likely using social network services
+    Why: Automatically the answers will cover both the expected positive aspects and more likely the adverse effects.  The interviewees might be even persuaded into ranking them.
+    (name of contributor) NA
+##### 2.5  What: Industry-driven issues engagement
+    When: Working with industry and generally know the key issues of concern to clients
+    How:talk with industry partners
+    Why: sometimes we can anticipate industry needs when we see that a particular problem has not been solved and we see a potential industrial application
+    (name of contributor) Antonio Maruglia
+##### 2.6  What: Talk to informants 
+    When: to get a feeling for challenges, implicit barriers, sensitivities
+    How: Various informal ways, Identify people from prior related projects who are on the ground 'informants' 
+    Why: gives you insights before you might hurst sensibilities
+    (name of contributor)Hannah Kesow
 
 ##### 2.7  What: 
     When:
