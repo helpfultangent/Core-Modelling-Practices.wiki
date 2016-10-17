@@ -169,11 +169,11 @@ Example: land use policy problems
     How: 
     Why: Because addressing the whole problem is too hard to know or have a clearly explained concept. Stakeholders may not know what they are agreeing to really and need smaller project bites to start down a path to action.
     (name of contributor)NA
-##### 4.6  What: 
+##### 4.6  What: Rich Descriptions
     When: 
-    How: 
+    How: Have stakeholders describe how a solution could potentially improve their life. Make sure you keep in regular contact with them. Showing what's in it for them.
     Why: 
-    (name of contributor)
+    (name of contributor) Elena
 ##### 4.7  What: 
     When: 
     How: 
