@@ -154,11 +154,11 @@ Example: land use policy problems
     Why: stakeholder in one room, included into project activities.
     (name of contributor) Hannah Keow
 
-##### 4.3  What: 
+##### 4.3  What: Play the devils advocate
     When: 
     How: 
     Why: 
-    (name of contributor) 
+    (name of contributor) Dan Ames
 ##### 4.4  What: 
     When: 
     How: 
