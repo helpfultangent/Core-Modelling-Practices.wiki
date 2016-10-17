@@ -139,11 +139,16 @@ Example: land use policy problems
     Why:
     Example: 
     (name of contributor)Scott Peckham
-##### 3.4  What: 
-    When:
-    How:
+##### 3.4  What: Previous literature review to identify variables used in similar models
+    When: 
+    How: we search previous literature to identify variables used in similar models and on which we have obviously to collect information. Then as a second step we ask stakeholders what variables are likely to have an influence on the phenomenon we want to study | we use a grounded theory approach, letting them speak
     Why:
-    (name of contributor)Kas
+    (name of contributor)Antonio Maruglia
+##### 3.5  What: Identify possible actions and costs/benefits associated with those actions
+    When: Usually the broad community stakeholders are defined in the earlier stages of a project, from them I mostly seek a problem definition (see Q1). Academic stakeholders are defined when writing the proposal. This is a HUGE barrier because if you fail to approach the people at the start it will be very difficult to get other researchers to contribute knowledge (unless you have a paper as a carrot)
+    How: This is usually already written into the research proposal. Mostly we need information about: 1) what actions would stakeholdders take? and 2) what costs and benefits are associated with these actions?
+    Why: It's important to identify stakeholders what is in it for them. Why would they give you the information? How would sharing their knoweldge benefit them?
+    (name of contributor)Antonio Marit
 **Q4 - How do you engage stakeholders effectively in formulating the problem?**
 ##### 4.1  What: 
     When:
