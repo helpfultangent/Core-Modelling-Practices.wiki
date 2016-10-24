@@ -41,3 +41,4 @@ What is the purpose of the model?  Who is the audience.
 ## Verification and Validation
 * Build confidence
  * Walk through the model
+ * Get legal status
