@@ -13,7 +13,17 @@ What is the purpose of the model?  Who is the audience.
   * Map the ontology
   * Compare epistemology perspectives (?)
 
+* Make a predictive model
+
+* Make an interpretive model
+ * Gamify
+ * Make-it-accessible/Dumb-down
+  * Leave out the numbers
+ * Walk through the model
+
 ## Calibration
  * [[Parameter identification]] - draft subpatterns from Environmental Modelling & Software draft Introductory Overview
 
 ## Verification and Validation
+* Build confidence
+ * Walk through the model
