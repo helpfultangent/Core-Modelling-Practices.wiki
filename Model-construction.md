@@ -8,7 +8,8 @@ What is the purpose of the model?  Who is the audience.
    e.g. scientific understanding, operational predictions, social learning
 
 * Make it reusable
- * Check compatibility / interfaces
+  * Granularity:  Break large models into "process components"
+  * Check compatibility / interfaces
   * Map the ontology
   * Compare epistemology perspectives (?)
 
