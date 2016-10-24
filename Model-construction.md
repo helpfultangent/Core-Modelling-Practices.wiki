@@ -9,6 +9,7 @@ What is the purpose of the model?  Who is the audience.
 
 * Make it reusable
   * Granularity:  Break large models into "process components"
+  * Provide model/process components with a standard interface that supports self-description and model control
   * Check compatibility / interfaces
   * Map the ontology
   * Compare epistemology perspectives (?)
