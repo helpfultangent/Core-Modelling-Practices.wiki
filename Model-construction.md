@@ -30,7 +30,7 @@ What is the purpose of the model?  Who is the audience.
  * Parallelisation
  * Model simplification
 
-* Software design practices
+## Software design and implementation
  * Modularity
  * Object-orientation
  * Functional programming/Workflow/Plug-n-play
