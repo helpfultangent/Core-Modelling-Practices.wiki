@@ -7,10 +7,7 @@ Patterns related to how models are constructed
 What is the purpose of the model?  Who is the audience.
    e.g. scientific understanding, operational predictions, social learning
 
-* Software design practices
- * Modularity
- * Object-orientation
- * Functional programming/Workflow/Plug-n-play
+* Design model architecture
 
 * Make it reusable
   * Granularity:  Break large models into "process components"
@@ -20,6 +17,8 @@ What is the purpose of the model?  Who is the audience.
   * Compare epistemology perspectives (?)
 
 * Make a predictive model
+ * Design-for-purpose
+ * Encapsulate knowledge
 
 * Make an interpretive model
  * Gamify
@@ -30,6 +29,11 @@ What is the purpose of the model?  Who is the audience.
 * Reduce run time
  * Parallelisation
  * Model simplification
+
+* Software design practices
+ * Modularity
+ * Object-orientation
+ * Functional programming/Workflow/Plug-n-play
 
 ## Calibration
  * [[Parameter identification]] - draft subpatterns from Environmental Modelling & Software draft Introductory Overview
