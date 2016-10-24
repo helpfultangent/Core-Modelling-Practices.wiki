@@ -4,6 +4,3 @@ Patterns related to how models are constructed
  * Check compatibility / interfaces
   * Map the ontology
   * Compare epistemology perspectives (?)
-
-* Documenting model construction and use
- * Self-description
