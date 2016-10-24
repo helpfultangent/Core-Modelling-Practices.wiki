@@ -36,5 +36,15 @@ Things that go wrong: Can generate distrust if the user doesn't understand that 
 Comments: Also useful for description of the model even if the only user is the modeller. And for debugging.
 
 ## Evaluation
+* What: description of practice
+* When: purpose the modeller wants to achieve
+ * context when
+ * steps when
+* How: articulate steps in the practice
+* Why: why this practice is useful in the particular context
+* In what situations should you NOT use?
+* Things that go wrong
+* Comments
+
 
 ## Monitoring and Maintenance
