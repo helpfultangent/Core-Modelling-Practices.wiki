@@ -4,6 +4,9 @@ Patterns related to how models are constructed
 
 ## Construction
 
+What is the purpose of the model?  Who is the audience.
+   e.g. scientific understanding, operational predictions, social learning
+
 * Make it reusable
  * Check compatibility / interfaces
   * Map the ontology
