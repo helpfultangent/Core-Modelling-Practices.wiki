@@ -39,16 +39,16 @@ Comments: Also useful for description of the model even if the only user is the 
 
 ### Accessibility assessment by naive users
 
-What: Pilot test with a 
-
-* When: purpose the modeller wants to achieve
- * context when
- * steps when
-* How: articulate steps in the practice
+What: Pilot test with a group of potential users who have not been involved in the model planning or development.
+When step: Evaluation, when the model is complete but not finalised
+When purpose: Confirm that the model may be useful and used
+When context: Where there are multiple external users or clients for the model.
+How: Workshop with the model developer present, present scenarios as training/introduction, users play with model.
+articulate steps in the practice
 * Why: why this practice is useful in the particular context
 * In what situations should you NOT use?
 * Things that go wrong: If there is inadequate management of expectations, the new users may identify additional desired features, leading to scope creep, budget and dealine blowout.
-* Comments
+* Comments: A similar process can be used to test the results of a model if reports are to be provided to interested parties.
 
 
 ## Monitoring and Maintenance
