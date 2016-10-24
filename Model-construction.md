@@ -27,6 +27,9 @@ What is the purpose of the model?  Who is the audience.
   * Leave out the numbers
  * Walk through the model
 
+* Reduce run time
+ * Parallelisation
+ * Model simplification
 
 ## Calibration
  * [[Parameter identification]] - draft subpatterns from Environmental Modelling & Software draft Introductory Overview
