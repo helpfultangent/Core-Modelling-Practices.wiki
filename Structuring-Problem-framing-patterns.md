@@ -1,4 +1,3 @@
-# Structuring problem framing patterns
 
 To make patterns useful, we need to avoid information overload. It's important to structure the patterns to make the learning curve easier. There is no single right way of structuring the patterns, so this is one first attempt.
 
