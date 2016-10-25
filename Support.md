@@ -26,6 +26,27 @@ Things that go wrong: Can generate distrust if the user doesn't understand that 
 
 Comments: Also useful for description of the model even if the only user is the modeller. And for debugging.
 
+### Community Documentation
+
+What: Interested community of users able to access and update user documents.
+
+When purpose: Dual purpose of community ownership/engagement and distribute workload.
+When step: Documentation
+When context: Model has wider level of interest. Particularly useful where the model is under continued modification and hence easy for documentation to become out of date.
+
+How:
+* Create community: canvass literature and clients
+* Select hosting tool
+* Appoint small steering group to take responsibility for managing community registration and privileges
+
+Why: Distributing workload. Different perspectives. Larger group of users with more expertise. Limits impact of staff turnover.
+
+Not use: Fixed model with limited user base.
+
+Things that go wrong: Variable quality of content, including conflicting or incorrect information. Steering group may be too passive, with bystander effect.
+
+Comments: Also useful for description of the model even if the only user is the modeller. And for debugging.
+
 ## Evaluation
 
 ### Accessibility assessment by naive users
