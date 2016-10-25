@@ -91,6 +91,7 @@ Why: why this practice is useful in the particular context:  future data collect
 In what situations should you NOT use?  in heuristic models, some interpretive models, models with no observations available
 
 Things that go wrong:  the cutoff of signal to noise is qualitative, may not be representative of system
+
 References and Resources:  Doherty and Hunt (2009), comment by Hill (2010), response by Doherty and Hunt (2009)
 
 Optional Comments
