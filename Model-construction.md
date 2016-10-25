@@ -38,7 +38,6 @@ What is the purpose of the model?  Who is the audience.
  * Model simplification
 
 ## Calibration
- * [[Parameter identification]] - draft subpatterns from Environmental Modelling & Software draft Introductory Overview
  * need to add more - see Anderson-Woessner-Hunt (2015) Chapter 9?
 Guideline:
 
@@ -50,7 +49,7 @@ Possible practice:
 
 Put information describing your practice into the suggested template below.
 If you find that an element in the template does not capture an important aspect of your practice, please fill-in and describe that element separately - use "comments" sparingly.
-
+*************************************************************
 What: Address model non-uniqueness
 Also known as: equifinality, mathematically under-determined and ill-posed 
 
@@ -72,7 +71,7 @@ References and Resources  Beven (2009)
 
 Optional Comments
 
-
+_________________________________
 Sub-patterns/practices
 
 What: Address model non-uniqueness/calculate parameter identification using SVD
@@ -85,7 +84,7 @@ Context: representing uncertainty, interpretation of model results and limitatio
 
 Steps or phases in modelling when used:  early prior to calibration, when new data can be collected 
 
-How: articulate steps in the practice - see Doherty and Hunt (2009), PEST utility GENLINPRED
+How: articulate steps in the practice - 1) calculate Jacobian matrix, 2) run software utility, plot graph:  see Doherty and Hunt (2009), PEST utility GENLINPRED
 
 Why: why this practice is useful in the particular context:  future data collection/efficiency of monitoring dollars
 
@@ -95,6 +94,11 @@ Things that go wrong:  the cutoff of signal to noise is qualitative, may not be 
 References and Resources:  Doherty and Hunt (2009), comment by Hill (2010), response by Doherty and Hunt (2009)
 
 Optional Comments
+
+*********************************************
+Subpattern-  Other parameter identification
+
+[[Parameter identification]] - draft subpatterns from Environmental Modelling & Software draft Introductory Overview
 
 ## Uncertainty (Verification and Validation)
  * Spirit of true disclosure / honest
