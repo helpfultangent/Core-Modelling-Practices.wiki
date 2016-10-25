@@ -65,7 +65,7 @@ Why: why this practice is useful in the particular context:  future data collect
 
 In what situations should you NOT use?  in heuristic models, some interpretive models, models with no observations available
 
-Things that go wrong:  can be incomplete
+Things that go wrong:  analysis can be incomplete because does not poll the representative uncertainty
 
 References and Resources  Beven (2009)
 
