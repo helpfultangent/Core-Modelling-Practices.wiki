@@ -38,12 +38,15 @@ How:
 * Create community: canvass literature and clients
 * Select hosting tool
 * Appoint small steering group to take responsibility for managing community registration and privileges
+* Consider template and/or voting system to encourage better quality content and motivate contributors
 
 Why: Distributing workload. Different perspectives. Larger group of users with more expertise. Limits impact of staff turnover.
 
 Not use: Fixed model with limited user base.
 
 Things that go wrong: Variable quality of content, including conflicting or incorrect information. Steering group may be too passive, with bystander effect.
+
+References and Resources: Ane xample is stackoverflow documentation section.
 
 Comments: Also useful for description of the model even if the only user is the modeller. And for debugging.
 
