@@ -1,6 +1,6 @@
 # Key points about patterns
 
- * A pattern is a commonly encountered practice that is a possible solution to a problem in a context
+ * A pattern describes how a commonly encountered practice is a possible solution to a problem in a context
  * A practice becomes transferable when it is accompanied by the reasons why it is useful in specific contexts
  * All practices are worth listing, but only  important practices (for the modeler) need to be fully described
  * Identifying "obvious" practices is still interesting because they are not obvious to everyone
