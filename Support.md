@@ -80,7 +80,7 @@ Also known as:
 
 When: 
 * purpose the modeller wants to achieve: a document for the coder(s) to work from
-* context: when the development of the code is split between two or more coders or the coder is not familiar with the biophysical processes in the model 
+* context: when the development of the code is split between two or more coders or the coder is not familiar with the processes to be represented in the model 
 * steps or phases in modelling when used: model formulation, model support
 
 How: 
@@ -89,7 +89,7 @@ How:
 * Begin coding the model and modify the documentation as needed during development if the model needs to depart from the original plan
 * Sections on testing are added after coding but what those sections might be can be planned before coding
 
-Why: There is actually some sort of documentation in place when the model is first completed.  As a means to involve others (with a modelling/technical bent) in the model specification.  As a means to describe to the coder what needs to be done.  
+Why: There is actually some sort of documentation in place when the model is first completed.  As a means to involve others (with a modelling/technical bent) in the model specification.  As a means to describe to the coder what needs to be done. Force designers to fully consider detail of model rules.
 
 In what situations should you NOT use?: A very complete documentation before any coding can be off-putting to some if trying to engage others in the specification.  Some people work in a way that they need to work in the code first (these are modeller/coder as the same person) and then describe what they did and needing to write the documentation up front would be stifling for them.
 
