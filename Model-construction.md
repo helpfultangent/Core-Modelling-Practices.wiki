@@ -54,7 +54,7 @@ What is the purpose of the model?  Who is the audience.
  * Do more to educate stakeholders about underlying physics, with animations, demonstrations, etc. when appropriate
  * Information hiding
 
-## Best practices to support reusability and comparability
+## Best practices to support reusability and composability
  * object-oriented;  model as an object with standard interface
  * version control
  * standardized metadata
