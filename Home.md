@@ -19,7 +19,7 @@ We use a '[[Patterns]]' approach to describe and document the practices, using o
   * Experimentation
   * Analysis
   * Communication of results
- * [[Model Maintenance]]
+ * [[Support]]
   * Documentation
   * Evaluation
   * Monitoring and Maintenance
