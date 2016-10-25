@@ -1,5 +1,5 @@
 Patterns related to how models are constructed
-* Physics-based models and methods
+* Physics-based models and methods that are computational
 * Software related selection, platform design, and tech stack 
 
 ## Data collection
