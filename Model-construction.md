@@ -45,3 +45,29 @@ What is the purpose of the model?  Who is the audience.
  * Walk through the model
  * Get legal status
  * need more - see Anderson-Woessner-Hunt (2015) Chapter 10?
+
+## Communication with stakeholders
+ * mass conservation
+ * demonstrate ability to reproduce some simple observations
+ * Involve stakeholders in collection of new data.
+ * Issues of trust:   Do stakeholders trust data from a given source.
+ * Do more to educate stakeholders about underlying physics, with animations, demonstrations, etc. when appropriate
+ * Information hiding
+
+## Best practices to support reusability and comparability
+ * object-oriented;  model as an object with standard interface
+ * version control
+ * standardized metadata
+ * standard interface (API) for self description and fine-grained control
+ * Issue: code lives longer than expected — e.g. ModFlow, sometime legal reasons; young people learning Fortran, COBOL, etc.
+ * quick and dirty vs. lasting code development;  craftsmanship
+ * model developers vs. model users
+ * appropriate scale, and physics
+ * Define the term "model": computational, stepping in time, advancing state variables
+ * What to do if you have limited resources.
+ * Incremental addition of processes, KISS
+ * Keep it simple, but keep it physically realistic  — (not cellular automata)
+ * Simplify as much as possible, but no more.
+ * Don’t throw “baby out with the bath water”
+ * Our work is constrained by laws of physics, e.g. conservation laws (maybe different than ecology)
+
