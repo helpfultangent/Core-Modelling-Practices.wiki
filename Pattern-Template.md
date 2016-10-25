@@ -1,4 +1,9 @@
 
+Guideline: 
+* Put information describing your practice into the suggested template below. 
+* If you find that an element in the template does not capture an important aspect of your practice, please fill-in and describe that element separately - use "comments" sparingly.
+
+Template:
 * What: description of practice
 * Also known as: list other names or titles used for this practice
 * When: 
