@@ -3,6 +3,7 @@ Guideline: Put information describing your practice into the suggested template 
 Template:
 
 * What: description of practice
+* Also known as: list other names or titles used for this practice
 * When: 
  * purpose the modeller wants to achieve
  * context when
