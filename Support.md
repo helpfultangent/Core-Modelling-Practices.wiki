@@ -66,7 +66,7 @@ How: Workshop with the model developer present, present scenarios as training/in
 
 Why: So that barriers to use are identified and corrected before release.
 
-Things that go wrong: If there is inadequate management of expectations, the new users may identify additional desired features, leading to scope creep, budget and dealine blowout.
+Things that go wrong: If there is inadequate management of expectations, the new users may identify additional desired features, leading to scope creep, budget and deadline blowout.
 
 Comments: A similar process can be used to test the results of a model if reports are to be provided to interested parties.
 
