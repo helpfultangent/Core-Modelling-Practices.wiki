@@ -37,10 +37,11 @@ What is the purpose of the model?  Who is the audience.
 
 ## Calibration
  * [[Parameter identification]] - draft subpatterns from Environmental Modelling & Software draft Introductory Overview
- * need to add more - see Anderson-Woessner-Hunt (2015) Chapter 9
+ * need to add more - see Anderson-Woessner-Hunt (2015) Chapter 9?
 
 ## Uncertainty (Verification and Validation)
  * Spirit of true disclosure / honest
  * Build confidence
  * Walk through the model
  * Get legal status
+ * need more - see Anderson-Woessner-Hunt (2015) Chapter 10?
