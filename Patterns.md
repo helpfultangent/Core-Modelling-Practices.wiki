@@ -1,4 +1,16 @@
+# Key points about patterns
 
+ * A pattern is a commonly encountered practice that is a possible solution to a problem in a context
+ * A practice becomes transferable when it is accompanied by the reasons why it is useful in specific contexts
+ * All practices are worth listing, but only  important practices (for the modeler) need to be fully described
+ * Identifying "obvious" practices is still interesting because they are not obvious to everyone
+ * Explicating why a practice was considered a good idea is a key contribution of our work
+ * Patterns can be organised hierarchically, e.g. the purpose of a practice is often a practice itself
+ * Practices exist that have the purpose of identifying the use of other practices
+
+**TODO**: add Sondoss' pattern FAQ to the wiki
+
+# Pattern-related resources
 * [FAQ](http://g.oswego.edu/dl/pd-FAQ/pd-FAQ.html)
 * [Hillside group homepage on resources regarding software patterns](http://www.hillside.net/patterns/)
 * ​[Open directory links related to patterns](http://www.dmoz.org/Computers/Programming/Methodologies/Patterns_and_Anti-Patterns/)
