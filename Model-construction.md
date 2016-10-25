@@ -40,6 +40,62 @@ What is the purpose of the model?  Who is the audience.
 ## Calibration
  * [[Parameter identification]] - draft subpatterns from Environmental Modelling & Software draft Introductory Overview
  * need to add more - see Anderson-Woessner-Hunt (2015) Chapter 9?
+Guideline:
+
+Put information describing your practice into the suggested template below.
+If you find that an element in the template does not capture an important aspect of your practice, please fill-in and describe that element separately - use "comments" sparingly.
+Template:
+
+Guideline:
+
+Put information describing your practice into the suggested template below.
+If you find that an element in the template does not capture an important aspect of your practice, please fill-in and describe that element separately - use "comments" sparingly.
+Template:
+
+What: Address model non-uniqueness
+Also known as: equifinality, mathematically under-determined and ill-posed 
+
+When: when there is a need to get the answer for the "right" reasons
+
+Context: representing uncertainty, interpretation of model results and limitations
+
+Steps or phases in modelling when used:  early prior to calibration, when new data can be collected, representing uncertainty in final model(s) 
+
+How: articulate steps in the practice - see sub-patterns below
+
+Why: why this practice is useful in the particular context:  future data collection/efficiency of monitoring dollars
+
+In what situations should you NOT use?  in heuristic models, some interpretive models, models with no observations available
+
+Things that go wrong:  can be incomplete
+
+References and Resources  Beven (2009)
+
+Optional Comments
+
+
+Sub-patterns/practices
+
+What: Address model non-uniqueness/calculate parameter identification using SVD
+
+Also known as: equifinality, mathematically under-determined and ill-posed 
+
+When: when there is a need to get the answer for the "right" reasons
+
+Context: representing uncertainty, interpretation of model results and limitations
+
+Steps or phases in modelling when used:  early prior to calibration, when new data can be collected 
+
+How: articulate steps in the practice - see Doherty and Hunt (2009), PEST utility GENLINPRED
+
+Why: why this practice is useful in the particular context:  future data collection/efficiency of monitoring dollars
+
+In what situations should you NOT use?  in heuristic models, some interpretive models, models with no observations available
+
+Things that go wrong:  the cutoff of signal to noise is qualitative, may not be representative of system
+References and Resources:  Doherty and Hunt (2009), comment by Hill (2010), response by Doherty and Hunt (2009)
+
+Optional Comments
 
 ## Uncertainty (Verification and Validation)
  * Spirit of true disclosure / honest
@@ -72,4 +128,3 @@ What is the purpose of the model?  Who is the audience.
  * Simplify as much as possible, but no more.
  * Don’t throw “baby out with the bath water”
  * Our work is constrained by laws of physics, e.g. conservation laws (maybe different than ecology)
-
