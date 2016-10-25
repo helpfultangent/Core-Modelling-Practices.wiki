@@ -1,3 +1,5 @@
+
+Guideline: Put information describing your practice into the suggested template below. If you find that an element in the template does not capture an important aspect of your practice, please fill-in and describe that element separately.
 Template:
 
 * What: description of practice
@@ -10,7 +12,7 @@ Template:
 * In what situations should you NOT use?
 * Things that go wrong
 * References and Resources
-* Comments
+* Optional Comments
 
 ## Documentation
 
