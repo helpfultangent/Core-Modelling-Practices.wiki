@@ -2,6 +2,7 @@
 
  * A pattern describes how a practice is a possible solution to a commonly encountered problem in a context
  * A practice becomes transferable when it is accompanied by the reasons why it is useful in specific contexts
+ * Identifying a practice and its pattern is not enough - the domain expert needs to agree that it is a pattern, and it is worth highlighting
  * All practices are worth listing, but only  important practices (for the modeler) need to be fully described
  * Identifying "obvious" practices is still interesting because they are not obvious to everyone
  * Explicating why a practice was considered a good idea is a key contribution of our work
