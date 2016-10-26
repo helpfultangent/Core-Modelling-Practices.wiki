@@ -51,6 +51,7 @@ Put information describing your practice into the suggested template below.
 If you find that an element in the template does not capture an important aspect of your practice, please fill-in and describe that element separately - use "comments" sparingly.
 *************************************************************
 What: Address model non-uniqueness
+
 Also known as: equifinality, mathematically under-determined and ill-posed 
 
 When: when there is a need to get the answer for the "right" reasons
