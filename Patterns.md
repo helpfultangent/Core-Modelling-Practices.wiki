@@ -6,8 +6,10 @@
  * All practices are worth listing, but only  important practices (for the modeler) need to be fully described
  * Identifying "obvious" practices is still interesting because they are not obvious to everyone
  * Explicating why a practice was considered a good idea is a key contribution of our work
- * Patterns can be organised hierarchically, e.g. the purpose of a practice is often a practice itself
- * Practices exist that have the purpose of identifying the use of other practices
+ * Practices might apply in contexts of different level of abstraction
+   * Practices that are at different levels of abstraction should all still be identified - they will form a hierarchy/network
+   * The purpose of a practice is often a practice itself
+   * Practices exist that have the purpose of identifying the use of other practices
 
 **TODO**: add Sondoss' pattern FAQ to the wiki
 
