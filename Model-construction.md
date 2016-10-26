@@ -79,21 +79,21 @@ What: Address model non-uniqueness/calculate parameter identification using SVD
 
 Also known as: equifinality, mathematically under-determined and ill-posed 
 
-When: when there is a need to get the answer for the "right" reasons
+When: when there is a need to get the answer for the "right" reasons; easy extension when a model is already hooked up to parameter estimation framework; when model forward runtime is fast
 
 Context: representing uncertainty, interpretation of model results and limitations
 
-Steps or phases in modelling when used:  early prior to calibration, when new data can be collected 
+Steps or phases in modelling when used:  early prior to calibration, when new data can be collected, at end to explain uncertainty in final model(s) 
 
-How: articulate steps in the practice - 1) calculate Jacobian matrix, 2) run software utility, plot graph:  e.g., see Doherty and Hunt (2009), PEST utility GENLINPRED
+How: articulate steps in the practice - 1) calculate Jacobian matrix, 2) run software utility, plot graph:  e.g., see Doherty and Hunt (2009) and Doherty et al. (2010), PEST utility GENLINPRED
 
-Why: why this practice is useful in the particular context:  future data collection/efficiency of monitoring dollars
+Why: why this practice is useful in the particular context:  future data collection/efficiency of monitoring dollars; helps to explain to others what is known (via observations) and what is not
 
 In what situations should you NOT use?  in heuristic models, some interpretive models, models with no observations available
 
-Things that go wrong:  the cutoff of signal to noise is qualitative, may not be representative of system
+Things that go wrong:  Because the cutoff of signal to noise is qualitative the result may not be representative of system
 
-References and Resources:  Doherty and Hunt (2009), comment by Hill (2010), response by Doherty and Hunt (2009)
+References and Resources:  Doherty and Hunt (2009), comment by Hill (2010), response by Doherty and Hunt (2009), Doherty et al. (2010)
 
 Optional Comments
 
