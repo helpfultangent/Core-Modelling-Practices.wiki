@@ -84,7 +84,7 @@ Context: representing uncertainty, interpretation of model results and limitatio
 
 Steps or phases in modelling when used:  early prior to calibration, when new data can be collected 
 
-How: articulate steps in the practice - 1) calculate Jacobian matrix, 2) run software utility, plot graph:  see Doherty and Hunt (2009), PEST utility GENLINPRED
+How: articulate steps in the practice - 1) calculate Jacobian matrix, 2) run software utility, plot graph:  e.g., see Doherty and Hunt (2009), PEST utility GENLINPRED
 
 Why: why this practice is useful in the particular context:  future data collection/efficiency of monitoring dollars
 
