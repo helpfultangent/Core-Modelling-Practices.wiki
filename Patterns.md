@@ -21,6 +21,7 @@
 # Examples of pattern catalogs
 * [ui-patterns​](http://ui-patterns.com/): Patterns for computer user interfaces,​ grouped by theme​
 * [Portland Pattern Repository](http://c2.com/ppr/index.html):  list of pattern language documents, and a wiki site for not-quite-yet patterns​​​
+* [creatingminds](http://creatingminds.org/): "Tools for creativity and Innovation",  in terms of "When to use it" and "How to use it"
 
 # ​Examples of pattern formats
 Suggestions for writing patterns: [hillside​](), [pattern languages](http://c2.com/cgi/wiki?TipsForWritingPatternLanguages), [tips for editors​](http://c2.com/doc/TipsForEditors.html)
