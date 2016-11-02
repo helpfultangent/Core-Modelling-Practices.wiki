@@ -80,10 +80,22 @@ Subpattern-  Other parameter identification
 [[Parameter identification]] - draft subpatterns from Environmental Modelling & Software draft Introductory Overview
 
 ## Uncertainty (Verification and Validation)
- * Spirit of true disclosure / honest
- * Build confidence
- * Walk through the model
- * Get legal status
+ * Justify use of the model
+  * Emphasise contribution to discourse
+  * Be honest about maturity/limitations / Spirit of true disclosure
+  * Communicate strength of support
+  * Communicate uncertainty
+  * Build confidence
+    * Walk through the model
+    * Be explicit about what makes a model adequate / Limit the scope
+     * Focus on important output variables
+     * Specify fitness for purpose criteria ([Haasnoot et al. 2014](http://dx.doi.org/10.1016/j.envsoft.2014.05.020), [Parker 2009](http://dx.doi.org/10.1111/j.1467-8349.2009.00180.x))
+  * Demonstrate robustness to uncertainty
+  * Get legal status
+  * **TODO**: relates to uncertainty framing
+ * Input validation
+   * Restrict inputs in the interface
+   * Check robustness to extreme values
  * Making model tests systematic
   * Collect tests for new components
  * Evaluate model performance
@@ -102,12 +114,6 @@ Subpattern-  Other parameter identification
        * Check whether sensitivities match expectation
    * Qualitative model evaluation
      * Domain experts review model logic
- * Determine what makes a model adequate
-  * Focus on important output variables
-  * Specify fitness for purpose criteria ([Haasnoot et al. 2014](http://dx.doi.org/10.1016/j.envsoft.2014.05.020), [Parker 2009](http://dx.doi.org/10.1111/j.1467-8349.2009.00180.x))
- * Input validation
-   * Restrict inputs in the interface
-   * Check robustness to extreme values
  * **TODO** need more - see Anderson-Woessner-Hunt (2015) Chapter 10?
 
 
