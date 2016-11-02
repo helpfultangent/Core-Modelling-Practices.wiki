@@ -86,12 +86,13 @@ Subpattern-  Other parameter identification
  * Get legal status
  * Making model tests systematic
   * Collect tests for new components
- * Evaluate model adequacy 
+ * Evaluate model performance
    * Use a statistical framework
    * Use multiple criteria
      * Multi-objective
      * Pattern oriented modelling (Grimm)
    * Quantitative performance measures ([Bennett et al. 2013](http://dx.doi.org/10.1016/j.envsoft.2012.09.011))
+     * **TODO**: add distinctions from Bennett et al. 2013
      * Check historical accuracy / replicative validity (Zeigler et al. 2000)
      * Check predictive accuracy - ability to generate results that are later shown to be accurate (Zeigler et al. 2000)
      * Checking model behaviour / structural validity (Zeigler et al. 2000)
