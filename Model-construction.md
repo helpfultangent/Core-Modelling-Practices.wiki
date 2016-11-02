@@ -84,7 +84,33 @@ Subpattern-  Other parameter identification
  * Build confidence
  * Walk through the model
  * Get legal status
- * need more - see Anderson-Woessner-Hunt (2015) Chapter 10?
+ * Making model tests systematic
+  * Collect tests for new components
+ * Evaluate model adequacy 
+   * Use a statistical framework
+   * Use multiple criteria
+     * Multi-objective
+     * Pattern oriented modelling (Grimm)
+   * Quantitative performance measures ([Bennett et al. 2013](http://dx.doi.org/10.1016/j.envsoft.2012.09.011))
+     * Check historical accuracy / replicative validity (Zeigler et al. 2000)
+     * Check predictive accuracy - ability to generate results that are later shown to be accurate (Zeigler et al. 2000)
+     * Checking model behaviour / structural validity (Zeigler et al. 2000)
+       * Check behaviour against simple cases
+       * Check behaviour against existing models
+       * Check behaviour of variables one-at-a-time
+       * Check whether sensitivities match expectation
+   * Qualitative model evaluation
+     * Domain experts review model logic
+ * Determine what makes a model adequate
+  * Focus on important output variables
+  * Specify fitness for purpose criteria ([Haasnoot et al. 2014](http://dx.doi.org/10.1016/j.envsoft.2014.05.020), [Parker 2009](http://dx.doi.org/10.1111/j.1467-8349.2009.00180.x))
+ * Input validation
+   * Restrict inputs in the interface
+   * Check robustness to extreme values
+ * **TODO** need more - see Anderson-Woessner-Hunt (2015) Chapter 10?
+
+
+#Unclassified notes - need to be placed within steps
 
 ## Communication with stakeholders
  * mass conservation
