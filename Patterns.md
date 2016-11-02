@@ -10,6 +10,9 @@
    * Practices that are at different levels of abstraction should all still be identified - they will form a hierarchy/network
    * The purpose of a practice is often a practice itself
    * Practices exist that have the purpose of identifying the use of other practices
+   * One way of representing the relationship between patterns hierarchically is to nest the patterns if they the lower level pattern is part of the implementation of the higher level, i.e. the decision to implement the high level practice is part of the context for using the low level practice. Patterns are siblings if they are separate steps within the implementation, i.e. they share the same high level practice within the context. If there are alternative ways of implementing a step within a pattern, the commonality between them is described as a practice of its own. The separate steps differ in their context in that one is usually a precursor for the other. This nesting is represented by ordering the steps. The result of this hierarchical nesting is an ordered set of practices nested at multiple levels of abstraction. Not all patterns may fit this approach, practices may appear at multiple places in the tree, and multiple nestings may be possible.
+
+
 
 **TODO**: add Sondoss' pattern FAQ to the wiki
 
