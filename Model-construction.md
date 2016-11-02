@@ -52,7 +52,7 @@ What is the purpose of the model?  Who is the audience.
 * Why this practice is useful in the particular context:  future data collection/efficiency of monitoring dollars
 * In what situations should you NOT use?  in heuristic models, some interpretive models, models with no observations available
 * Things that go wrong:  analysis can be incomplete because does not poll the representative uncertainty
-* References and Resources  Beven (2009)
+* References and Resources:  Beven (2009)
 * Optional Comments
 </p></details>
 
@@ -81,7 +81,10 @@ Subpattern-  Other parameter identification
 
 ## Uncertainty (Verification and Validation)
  * Justify use of the model
-  * Emphasise contribution to discourse
+  * Emphasise contribution if model is wrong
+    * [[Use exploratory modelling]]
+      * Demonstrate robustness of recommendation
+    * Make an interpretive model
   * Be honest about maturity/limitations / Spirit of true disclosure
   * Communicate strength of support
   * Communicate uncertainty
@@ -90,7 +93,6 @@ Subpattern-  Other parameter identification
     * Be explicit about what makes a model adequate / Limit the scope
      * Focus on important output variables
      * Specify fitness for purpose criteria ([Haasnoot et al. 2014](http://dx.doi.org/10.1016/j.envsoft.2014.05.020), [Parker 2009](http://dx.doi.org/10.1111/j.1467-8349.2009.00180.x))
-  * Demonstrate robustness to uncertainty
   * Get legal status
   * **TODO**: relates to uncertainty framing
  * Input validation
