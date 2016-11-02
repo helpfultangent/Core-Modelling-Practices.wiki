@@ -39,39 +39,33 @@
   * Minimum number of samples required for statistically representative sample
   * Design of experiments - samples required to estimate main and specified interaction effects
 
-* Quantify uncertainty
-  * Use a model with probabilistic inputs
-    * Bayesian networks
-    * Error propagation equations, Stochastic Differential Equations?
-  * Repeat model runs with different input values
-    * Use a surrogate / meta-model
-
 ## Analysis
-(Maybe influence the choice of method in Experimentation)
+Draw conclusions - Answer the model question (May influence the choice of method in Experimentation)
 
-* Recommend decisions
+* Evaluate alternative decisions
   * Report solution from optimisation
-  * Produce trade-off curve
+  * Produce trade-off curve between objectives / Exclude dominated solutions
   * Identify context-specific solutions
   * Identify opportunities/vulnerabilities
-* Draw conclusions
-  * Identify patterns
-    * Analytical methods
-      * Identify influential factors
-      * Regression-based approach?
-    * Multidimensional visualisation (this is quite a large overarching category)
-      * Visually testing hypotheses
-      * Heatmaps
-      * Arrays of charts
   * Assess robustness [Herman et al. 2015](http://dx.doi.org/10.1061/(ASCE)WR.1943-5452.0000509)
     * Multivariate thresholds
-    * Assess regret - cost of choosing incorrectly
+    * Assess regret - cost of choosing incorrectly; good in some situations, bad in others
       * Chosen solution vs best solution in prevailing state of the world
       * Chosen solution in prevailing state of the world vs expected performance
-    * Satisfice / Assess adequacy
+    * Satisfice / Assess adequacy ; good in all feasible situations
       * Domain criterion - volume of uncertain factor space in which a solution meets requirements
       * Quantify uncertainty horizon - how far assumptions can change before system fails
       * Robust regions visualisation
+* Identify patterns
+    * How does output respond to input
+    * Areas of parameter space with different behaviour
+    * Analytical methods
+      * Identify influential factors
+      * Regression-based approach?
+    * Multidimensional visualisation (this is quite a large overarching practice)
+      * Visually testing hypotheses
+      * Heatmaps
+      * Arrays of charts
 
 * Identify influential factors
   * Factor prioritisation / Ranking factors based on sensitivity
@@ -80,9 +74,18 @@
     * Local one-at-a-time
   * Random forest variable importance
   * Factors causing failure
-    * Scenario discovery ([Bryant & Lempert 2010](10.1016/j.techfore.2009.08.002))
-    * Robust regions visualisation
+    * Identify values of factors influencing outcomes  / Factor mapping
 * Identify values of factors influencing outcomes  / Factor mapping
+    * Sensitivity across space, e.g. DELSA ([Rakovec et al. 2014](http://dx.doi.org/10.1002/2013WR014063))
+    * Scenario discovery ([Bryant & Lempert 2010](http://dx.doi.org/10.1016/j.techfore.2009.08.002))
+    * Robust regions visualisation
+
+* Quantify uncertainty
+  * Use a model with probabilistic inputs
+    * Bayesian networks
+    * Error propagation equations, Stochastic Differential Equations?
+  * Repeat model runs with different input values
+    * Use a surrogate / meta-model
 
 ## Communication of results
  * Framing of uncertainty (paper with subpatterns in progress - see Joseph)
