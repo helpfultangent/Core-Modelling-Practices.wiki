@@ -45,6 +45,7 @@
 </p></details>
 
 * **Choose model type**
+  * Identify end-user
   * Choose model based on end-user
       * [[Design a research-oriented model]]
       * [[Design a policy-oriented model]]
@@ -60,14 +61,32 @@
 
 * [[Practices-Inventory-List]] - questions
 * [[Practices-from-the-iEMSS-2016-workshop]]
-* [[Structuring-Problem-framing-patterns]]
 
-* Organise stakeholder engagement
-  * Select level of engagement
+* Develop stakeholder engagement plan
+  * Participatory design of stakeholder engagement (Barreteau et al., 2010)
+* [[Identifying stakeholders]]
+* [[Identifying stakeholder sensitivities]]
+* [[Identifying what information you need from stakeholders]]
+* [[Problem formulation with stakeholders]]
+* [[Identifying-project-outcomes-that-satisfy-stakeholder-objectives]]
+* Identify and communicate why stakeholder would want to participate
+  * How the project helps them
+  * Evaluate commitment required
+* Structure stakeholder engagement
+  * [[Determine level of stakeholder engagement]]
+  * At what stages should they be involved? (Hare, 2011)
+    * Engage stakeholders as early and as often as possible
+    * Front and back end engagement
+    * Co-construction
+    * Front end engagement
+    * Back end engagement
   * [[Create organisational structure]]
     * [[Facilitated communication]] / stakeholder-facilitator-modeller
     * Modeller-managed
     * Oversight-controlled
+    * Engage representative stakeholders
+    * Engage stakeholders as individuals
+  * Provide support to stakeholders to enable effective engagement
 
 ## Resources
 
