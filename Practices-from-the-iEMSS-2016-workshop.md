@@ -7,7 +7,7 @@ Each Response should include:
     Why:
     (name of contributor)
 
-**Q1- How do you identify stakeholders?**
+# Q1- How do you identify stakeholders?
 
 ##### 1.1 What: _**Stakeholder mapping/analysis**_
     When: identifying stakeholders
@@ -16,8 +16,9 @@ Each Response should include:
     (name of contributor) NA
 
 ##### 1.2 What: _**Literature review describing similar problems**_
-_**Contacting associations/community groups who seem to indlue people that are responsible / affected by the problem**_
-_**Identify and contact governmental departments who should be doing something about it**_
+* _**Contacting associations/community groups who seem to indlue people that are responsible / affected by the problem**_
+* _**Identify and contact governmental departments who should be doing something about it**_
+
     When:
     How:
     Why:
@@ -41,7 +42,7 @@ _**Identify and contact governmental departments who should be doing something a
     Why: determine connectivity between people, roles, hierarchy, power structure
     (name of contributor) NA
 
-### 1.6 What: _**Talk to policy makers**_
+##### 1.6 What: _**Talk to policy makers**_
     When:
     How:
     Why:Find out who they interact with, which NGOs, community groups, individuals
@@ -71,7 +72,7 @@ Example: land use policy problems
     (name of contributor)
 
 
-**Q2 - How do you identify sensitivities?**
+# **Q2 - How do you identify sensitivities?**
 
 ##### 2.1 What: The unbiased observer 
     When: Look for opportunities to see/hear stakeholders articulate their concerns that I don't need to arrange. Talk to people who are aware of the issues, but who are not stakeholders directly. Gather "community perceptions"
@@ -105,7 +106,7 @@ Example: land use policy problems
     When: to get a feeling for challenges, implicit barriers, sensitivities
     How: Various informal ways, Identify people from prior related projects who are on the ground 'informants' 
     Why: gives you insights before you might hurst sensibilities
-    (name of contributor)Hannah Kesow
+    (name of contributor)Hannah Kosow
 
 ##### 2.7  What: Open discussion with homogeneous small groups
     When: Typically used at scenario development stage. Identifying sensitive topics is more difficult when in a mixed focus group. People will/may not feel comfortable voicing their sensitivities if other viewpoints are at the meeting.
@@ -114,7 +115,7 @@ Example: land use policy problems
     Example: Many research projects where I worked with local interest gruops = farmers, NGOs, etc.
     (name of contributor) Marit
 
-**Q3 - How do you identify what information you need from stakeholders?**
+# **Q3 - How do you identify what information you need from stakeholders?**
 ##### 3.1  What: What matters most to you?
     When:Almost always use this, but particularly when need someone else to implement the outcome
     How: one-on-one (mostly) dialogue, prior knowledge of sensitivities, negotiation of what and also their investment.
@@ -142,7 +143,8 @@ Example: land use policy problems
     How: This is usually already written into the research proposal. Mostly we need information about: 1) what actions would stakeholdders take? and 2) what costs and benefits are associated with these actions?
     Why: It's important to identify stakeholders what is in it for them. Why would they give you the information? How would sharing their knoweldge benefit them?
     (name of contributor)Antonio Marit
-**Q4 - How do you engage stakeholders effectively in formulating the problem?**
+
+# **Q4 - How do you engage stakeholders effectively in formulating the problem?**
 ##### 4.1  What: Develop trust/respect with active listening and paraphrasing
     When: 
     How: Active listening and paraphrasing and follow-up questions.  Good communication and explaining skills
@@ -185,7 +187,7 @@ Example: land use policy problems
     Why: 
     (name of contributor) Marit
 
-**Q5 - How do you identify and select project outcomes that satisfy stakeholder objectives?**
+# **Q5 - How do you identify and select project outcomes that satisfy stakeholder objectives?**
 
 ##### 5.1 - Prioritise, order your outcomes so that you attempt to resolve problems and show results ?nigre? - early even if it's not the final story.
 
@@ -194,7 +196,7 @@ Example: land use policy problems
     How: Box it in 1st might be a technical bound then a minimum acceptable and then negotiate
     Why: Solution is usually open-ended savehohat??? hard to be clearly identified actual outcomes usually.
 
-**Q6 - How do you determine the level of authenticity the stakeholders should have in making decisions about the model?**
+# **Q6 - How do you determine the level of authenticity the stakeholders should have in making decisions about the model?**
 
 ##### 6.1 - Modelers should exercise some care in not "equalizing" all points of view if that is inappropriate.     Decision makers may see a 50/50 situation that should be more like 20/80.
 
