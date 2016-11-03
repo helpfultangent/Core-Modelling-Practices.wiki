@@ -1,3 +1,5 @@
+**TODO** need to add practices from Meeting 1 spreadsheet
+
 <details>
   <summary>What: **Planning**</summary>
 <p>
@@ -84,10 +86,40 @@
     * [[Facilitated communication]] / stakeholder-facilitator-modeller
     * Modeller-managed
     * Oversight-controlled
+    * Request formal submissions
     * Engage representative stakeholders
     * Engage stakeholders as individuals
   * Provide support to stakeholders to enable effective engagement
 
 ## Resources
 
+**TODO** Is this a separate step, or just part of the context for the preceding ones?
+
 ## Preliminary conceptual model
+Purpose: First draft of the model
+
+* Describe flow of influence from model inputs to outputs
+  * Define key entities or system components influencing the desired output of the model
+  * Define relationships between entities
+* Communicate the model
+  * Arrow-based diagram
+  * Narrative
+  * Textual description of "what happens if"
+  * Check relationship between pairs of entities **TODO** does this overlap with [[Model-construction#uncertainty-verification-and-validation]] - is it a practice that is used in both cases? (Liu et al. 2008)
+    * Check direction of change
+    * Check relative magnitude of effect
+    * Check what other factors mediate the effect
+    * Specify equations or rules (only in construction phase)
+* Define how entities will be used in analysis (**TODO** this overlaps with [[Application#experimentation]]?)
+  * Define entities that will be set by user
+    * Allow user to vary policy options / Definition of decision alternatives / management options
+    * Allow user to vary exogeneous variables / Definition of states of the world
+    * Define outputs of interest
+* Remove entities that do not affect output
+
+* Use a conceptual model to build shared understanding (Bertone et al., 2016)
+* Data sources to use to develop conceptual model (Vennix et al., 1990):
+  * Literature review
+  * Expert and stakeholders interviews
+  * Workshops
+  * Electronic workbooks (?)
