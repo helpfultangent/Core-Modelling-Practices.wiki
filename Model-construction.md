@@ -1,13 +1,74 @@
-Patterns related to how models are constructed
+Patterns related to how models are constructed. Delivers on a plan, converting design into a complete model, ready for use.
+
 * Physics-based models and methods that are computational
 * Software related selection, platform design, and tech stack 
 
+* Follow an existing methodology
+  * Soft systems methodology
+* Mixed methods
+
 ## Data collection
 
-## Construction
+* Identifying data requirements
+  * Identifying data quality requirements
+  * Identifying temporal and spatial scope requirements
+* Cataloguing data
+  * What is the quality of the data?
+  * Identify constraints on the data
+* Obtaining data
+* Data sources:
+  * Qualitative data
+  * Quantitative data
+  * Established theory about values of variables
+  * Existing models
+  * Published studies
+  * Expert opinion
+* Addressing gaps between available and needed data
+  * Interpolation
+* Addressing data privacy or sensitivity issues
+* Transforming data
+  * Upscaling
+  * Downscaling
 
-What is the purpose of the model?  Who is the audience.
-   e.g. scientific understanding, operational predictions, social learning
+## Construction
+Convert model design into functioning model
+
+* Context:
+ * What is the purpose of the model?  Who is the audience.
+   * e.g. scientific understanding, operational predictions, social learning **TODO** see [[Planning]]
+   * Choose spatial and temporal scale **TODO** Not sure this belongs here?
+   * Determine tolerable uncertainty
+   * Determine level of detail of representation of variables
+ * System entities and relationships
+ * Data available
+ * Resources available
+ * Understanding of existing theory and models
+
+* Apply an existing generic model
+* Adapt a model from a similar system
+* Construct a new model
+  * Use existing scientific knowledge
+  * Propose new hypotheses
+  * Use multiple theories
+
+* Choose a model family (Kelly et al. 2013, Jakeman et al. 2006)
+  * Choose ... Differential equations / system dynamics
+  * Conceptual models
+   * Bayesian networks
+   * Compartmental models
+  * Stochastic
+    * Markov chains
+  * Agent-based modelling
+  * Rule-based models
+  * Empirical/statistical models
+  * Dynamic models
+  * Spatial models
+
+* Plan how limitations and assumptions of a model will be managed
+* Plan accessibility and usability of the model/interface
+* Set up model use constraints
+  * Assign intellectual property rights
+  * Determine licensing
 
 * Design model architecture
 
@@ -39,6 +100,9 @@ What is the purpose of the model?  Who is the audience.
 
 ## Calibration
  * need to add more - see Anderson-Woessner-Hunt (2015) Chapter 9?
+
+* Use theory or expert advice to supplement or substitute for inadequate data
+* Quantify parameter uncertainty
 
 *************************************************************
 <details>
