@@ -53,6 +53,10 @@
       * [[Design a policy-oriented model]]
   * Choose model based on how user will use it
       * Models as decision making tools
+      * Models as management learning tools (**TODO** here in planning or in [[Model Construction]]?)
+        * Models for program evaluation (NRC, 2009)
+        * Models for deliberation with analysis (NRC, 2009)
+        * Models for adaptive management (NRC, 2009)
       * [[Design a model as a thinking tool]]
         * Conceptual model
         * Game playing
