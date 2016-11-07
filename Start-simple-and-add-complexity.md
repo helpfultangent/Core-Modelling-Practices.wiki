@@ -6,7 +6,8 @@
     * Establish trust in a model
  * Context:
      * Users aren't sure what information they will eventually need / information needs are uncertain and changing
-     * Users are able to understand a simple form of the model, and there is a possibility it will do the job
+     * Users are able and interested in understanding a simple form of the model
+     * There is a possibility that a simple model will do the job
  * Step: [[Model construction#Construction]], and [[Application#Communication of results]]
 * How: 
   * Start with the simplest model stakeholders that might address basic questions
