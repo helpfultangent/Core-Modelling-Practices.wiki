@@ -51,6 +51,10 @@ Convert model design into functioning model
   * Propose new hypotheses
   * Use multiple theories
 
+* Define level of model complexity
+  * [[Start simple and add complexity]]
+  * **TODO** need to include other perspectives
+
 * Choose a model family (Kelly et al. 2013, Jakeman et al. 2006)
   * Choose ... Differential equations / system dynamics
   * Conceptual models
