@@ -24,6 +24,9 @@
   * If it doesn't to the job, then because it is well understood, it can easily be made more complex
   * If a model is understandable, modellers are more likely to be able to evaluate it, improve it, and therefore trust results
 * In what situations should you NOT use?
+  * Users have a clear understanding of model purpose, such that the overhead involved with building in iteration is not necessary
+  * The approach used to modelling does not require establishing trust, e.g. because establishing trust would be too difficult in the first place
+  * Users will have trouble understanding even a simple model, so another approach is needed for justifying the use of the model
 * Things that go wrong
 * References and Resources
   * Blog description of this pattern and examples: https://i2insights.org/2016/11/03/model-complexity/
