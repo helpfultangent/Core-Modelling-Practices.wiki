@@ -88,28 +88,50 @@ Draw conclusions - Answer the model question (May influence the choice of method
     * Use a surrogate / meta-model
 
 ## Communication of results
-* Purpose: being clear and concise; achieve meaningful uptake of results, influencing decision or changing understanding
+* Purpose: 
+  * communication with stakeholders regarding results (rather than in [[Planning]], e.g. problem definition, or [[Support]], e.g. how to use model)
+  * being clear and concise; 
+  * achieve meaningful uptake of results, influencing decision or changing understanding
+
 
 * Tailor communication to audience
   * Avoid jargon or technical language
   * Structured audience analysis (Hall et al. 2014)
+
+* Communicate mental picture of whole system
+  * Use images, visual aids
+
+* Communicate pathways to result
+    * Involve stakeholders from beginning of project
+    * Involve stakeholders in collection of new data.
+
+* Be transparent about model
+* Focus on problem, not model
+
+* Information hiding
+
+* **TODO** add missing practices from [Hall et al. 2014](http://dx.doi.org/10.1016/j.envsoft.2014.01.007)
+* **TODO** add missing practices from Kelleher and Wagner 2011
+
+### Preparing background knowledge
 * Clarify terms and concepts
   * Illustrate with examples
   * Illustrate with non-examples
   * Seek feedback regarding understanding of terms
-* Communicate mental picture of whole system
-  * Use images, visual aids
-* Communicate pathways to result
-  * Involve stakeholders from beginning of project
+* Teach basic understanding
+    * Do more to educate stakeholders about underlying physics, with animations, demonstrations, etc. when appropriate
+    * mass conservation
+
+### Coping with acceptance of model results
 * Handle dissonance with pre-existing knowledge
-  * Acknowledge different system view
-  * Framing of uncertainty
+    * Acknowledge different system view
+    * Framing of uncertainty
+* Establish trust in model and results
+    * Demonstrate ability to reproduce some simple observations (possible overlap with [[Support]])
+    * Do stakeholders trust data from a given source.
+
 * Framing of uncertainty (paper with subpatterns in progress - see Joseph)
    * Express model scope
    * [[Discuss model limitations]]
    * Allow end-users to form their own opinion - about results, about underlying assumptions
-* **TODO** add missing practices from [Hall et al. 2014](http://dx.doi.org/10.1016/j.envsoft.2014.01.007)
-* **TODO** add missing practices from Kelleher and Wagner 2011
 
-* Be transparent about model
-* Focus on problem, not model
