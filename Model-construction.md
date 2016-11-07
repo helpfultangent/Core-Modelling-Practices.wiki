@@ -185,14 +185,6 @@ Subpattern-  Other parameter identification
 
 #Unclassified notes - need to be placed within steps
 
-## Communication with stakeholders
- * mass conservation
- * demonstrate ability to reproduce some simple observations
- * Involve stakeholders in collection of new data.
- * Issues of trust:   Do stakeholders trust data from a given source.
- * Do more to educate stakeholders about underlying physics, with animations, demonstrations, etc. when appropriate
- * Information hiding
-
 ## Best practices to support reusability and composability
  * object-oriented;  model as an object with standard interface
  * version control
