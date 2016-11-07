@@ -104,6 +104,7 @@ Draw conclusions - Answer the model question (May influence the choice of method
 * Communicate pathways to result
     * Involve stakeholders from beginning of project
     * Involve stakeholders in collection of new data.
+    * [[Start simple and add complexity]]
 
 * Be transparent about model
 * Focus on problem, not model
@@ -122,16 +123,42 @@ Draw conclusions - Answer the model question (May influence the choice of method
     * Do more to educate stakeholders about underlying physics, with animations, demonstrations, etc. when appropriate
     * mass conservation
 
-### Coping with acceptance of model results
+### Handling acceptance of model results
+* Also see [[Model-construction#uncertainty-verification-and-validation]]
+* This topic also relates to ideas of knowledge production and governance (of interest to co-creation group)
+
+* Justify use of the model
+  * Emphasise contribution if model is wrong
+    * [[Use exploratory modelling]]
+      * Demonstrate robustness of recommendation
+    * Make an interpretive model
+  * Be honest about maturity/limitations / Spirit of true disclosure
+  * Communicate strength of support
+  * Communicate uncertainty
+  * Build confidence / Establish trust in model and results
+    * Walk through the model
+    * Demonstrate ability to reproduce some simple observations (possible overlap with [[Support]])
+    * [[Start simple and add complexity]]
+    * Be explicit about what makes a model adequate / Limit the scope
+     * Focus on important output variables
+     * Specify fitness for purpose criteria ([Haasnoot et al. 2014](http://dx.doi.org/10.1016/j.envsoft.2014.05.020), [Parker 2009](http://dx.doi.org/10.1111/j.1467-8349.2009.00180.x))
+    * Do stakeholders trust data from a given source.
+  * Get legal status
+  * **TODO**: relates to uncertainty framing
+ * Input validation
+   * Restrict inputs in the interface
+   * Check robustness to extreme values
+
 * Handle dissonance with pre-existing knowledge
     * Acknowledge different system view
     * Framing of uncertainty
-* Establish trust in model and results
-    * Demonstrate ability to reproduce some simple observations (possible overlap with [[Support]])
-    * Do stakeholders trust data from a given source.
+
+* Avoid model being used to avoid decisions
+  * Eliminate motivations for abuse of the model
+    * Get stakeholders to be willing to compromise
+  * ...?
 
 * Framing of uncertainty (paper with subpatterns in progress - see Joseph)
    * Express model scope
    * [[Discuss model limitations]]
    * Allow end-users to form their own opinion - about results, about underlying assumptions
-
