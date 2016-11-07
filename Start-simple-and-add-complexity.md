@@ -2,11 +2,11 @@
 * Also known as: 
 * When: 
  * Purpose:
-   * Define the level of complexity needed in a model
-   * Establish trust in a model
+    * Define the level of complexity needed in a model
+    * Establish trust in a model
  * Context:
-    * Users aren't sure what information they will eventually need / information needs are uncertain and changing
-    * Users are able to understand a simple form of the model, and there is a possibility it will do the job
+     * Users aren't sure what information they will eventually need / information needs are uncertain and changing
+     * Users are able to understand a simple form of the model, and there is a possibility it will do the job
  * Step: [[Model construction#Construction]], and [[Application#Communication of results]]
 * How: 
   * Start with the simplest model stakeholders that might address basic questions
