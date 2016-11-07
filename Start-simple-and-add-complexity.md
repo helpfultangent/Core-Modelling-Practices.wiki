@@ -11,6 +11,10 @@
  * Step: [[Model construction#Construction]], and [[Application#Communication of results]]
 * How: 
   * Start with the simplest model stakeholders that might address basic questions
+  * The simple model might take different forms, e.g.
+    * Spreadsheet model
+    * Extract key relationships from a detailed model 
+    * ...
   * Present the model to stakeholders and ask for feedback
   * Similar to model prototyping approaches
 * Why:
