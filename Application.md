@@ -153,6 +153,8 @@ Draw conclusions - Answer the model question (May influence the choice of method
     * Acknowledge different system view
     * Framing of uncertainty
 
+* Handling dissonance with desired results
+
 * Avoid model being used to avoid decisions
   * Eliminate motivations for abuse of the model
     * Get stakeholders to be willing to compromise
