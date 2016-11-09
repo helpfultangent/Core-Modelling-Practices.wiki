@@ -45,7 +45,7 @@ Draw conclusions - Answer the model question (May influence the choice of method
 * Evaluate alternative decisions
   * Report solution from optimisation
   * Produce trade-off curve between objectives / Exclude dominated solutions
-  * Identify context-specific solutions
+  * [[Identify context-specific solutions]]
   * Identify opportunities/vulnerabilities
   * Assess robustness [Herman et al. 2015](http://dx.doi.org/10.1061/(ASCE)WR.1943-5452.0000509)
     * Multivariate thresholds
@@ -60,10 +60,10 @@ Draw conclusions - Answer the model question (May influence the choice of method
     * How does output respond to input
     * Areas of parameter space with different behaviour
     * Analytical methods
-      * Identify influential factors
+      * [[Identify influential factors]]
       * Regression-based approach?
     * Multidimensional visualisation (this is quite a large overarching practice)
-      * Visually testing hypotheses
+      * [[Visually testing hypotheses]]
       * Heatmaps
       * Arrays of charts
 
@@ -74,8 +74,8 @@ Draw conclusions - Answer the model question (May influence the choice of method
     * Local one-at-a-time
   * Random forest variable importance
   * Factors causing failure
-    * Identify values of factors influencing outcomes  / Factor mapping
-* Identify values of factors influencing outcomes  / Factor mapping
+    * [[Identify values of factors influencing outcomes]]  / Factor mapping
+* [[Identify values of factors influencing outcomes]]  / Factor mapping
     * Sensitivity across space, e.g. DELSA ([Rakovec et al. 2014](http://dx.doi.org/10.1002/2013WR014063))
     * Scenario discovery ([Bryant & Lempert 2010](http://dx.doi.org/10.1016/j.techfore.2009.08.002))
     * Robust regions visualisation
