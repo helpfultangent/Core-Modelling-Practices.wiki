@@ -69,6 +69,7 @@ Draw conclusions - Answer the model question (May influence the choice of method
 
 * Identify influential factors
   * Factor prioritisation / Ranking factors based on sensitivity
+    * Two-step screening+prioritisation
   * Variance-based sensitivity analysis
   * Derivative-based sensitivity analysis
     * Local one-at-a-time
