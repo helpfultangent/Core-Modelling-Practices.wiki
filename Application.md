@@ -136,6 +136,8 @@ Draw conclusions - Answer the model question (May influence the choice of method
   * Be honest about maturity/limitations / Spirit of true disclosure
   * Communicate strength of support
   * Communicate uncertainty
+    * Avoid giving precise estimates
+  * Establish trust in the modelling team
   * Build confidence / Establish trust in model and results
     * Walk through the model
     * Demonstrate ability to reproduce some simple observations (possible overlap with [[Support]])
@@ -155,6 +157,9 @@ Draw conclusions - Answer the model question (May influence the choice of method
     * Framing of uncertainty
 
 * Handling dissonance with desired results
+
+* Handling uncertainty avoidance
+  * Focus on what is certain, e.g. "change their decision-making approaches, emphasize robust planning, built-in flexibility, and real options"
 
 * Avoid model being used to avoid decisions
   * Eliminate motivations for abuse of the model
