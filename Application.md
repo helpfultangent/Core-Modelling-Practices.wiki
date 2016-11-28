@@ -61,6 +61,7 @@ Draw conclusions - Answer the model question (May influence the choice of method
     * Areas of parameter space with different behaviour
     * Analytical methods
       * [[Identify influential factors]]
+      * [[Compare contribution of variables to uncertainty]], e.g. ANOVA
       * Regression-based approach?
     * Multidimensional visualisation (this is quite a large overarching practice)
       * [[Visually testing hypotheses]]
