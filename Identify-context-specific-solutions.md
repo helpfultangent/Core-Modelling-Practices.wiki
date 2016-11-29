@@ -6,9 +6,11 @@
  * Step: [[Application#Analysis]]
 * How:
   * For specific circumstances, identify the solution that would work best
+  * Where the contexts alternate over time, this can be thought of as regime-specific solutions.
 * Why: why this practice is useful in the particular context
 * In what situations should you NOT use?
   * If there are well defined context-specific solutions already, then emphasis should shift to when to switch between them, e.g. identifying adaptive pathways.
 * Things that go wrong
 * References and Resources
+  * Examples in water resources: urban drought restrictions on water use, announced allocations
 * Optional Comments
